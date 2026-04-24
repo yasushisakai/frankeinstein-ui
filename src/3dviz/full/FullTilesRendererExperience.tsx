@@ -519,7 +519,7 @@ export const FullTilesRendererExperience: FC<SceneProps> = props => {
   useGoogleMapsAPIKeyControls()
   return (
     <>
-      <Canvas frameloop='demand'>
+      <Canvas frameloop='always'>
         <Stats />
         <Scene {...props} />
       </Canvas>
